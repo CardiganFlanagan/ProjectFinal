@@ -34,7 +34,7 @@ public class Employee implements UserDetails {
 
     @ManyToMany(fetch = FetchType.EAGER)
     @JoinTable(
-            name = "t_employee_technology",
+            name = "t_employee_technologies",
             joinColumns=@JoinColumn(name = "employee_id"),
             inverseJoinColumns = @JoinColumn(name = "technology_id")
     )
