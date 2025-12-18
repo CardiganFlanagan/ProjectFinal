@@ -7,8 +7,8 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import org.springframework.security.core.GrantedAuthority;
+import org.springframework.security.core.userdetails.UserDetails;
 
-import java.security.Permission;
 import java.util.Collection;
 import java.util.List;
 import java.util.Set;
@@ -18,7 +18,7 @@ import java.util.Set;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class Employee {
+public class Employee implements UserDetails {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -37,7 +37,7 @@ public class Employee {
             joinColumns=@JoinColumn(name = "employee_id"),
             inverseJoinColumns = @JoinColumn(name = "technology_id")
     )
-    private Set<Technology> technologys;
+    private Set<Technology> technologies;
 
     @ManyToMany(fetch = FetchType.EAGER)
     @JoinTable(
