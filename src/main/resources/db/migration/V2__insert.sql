@@ -9,9 +9,9 @@ VALUES
 
 INSERT INTO t_employee(name,age,team_id,email,password,role)
 VALUES
-    ('Dan',20,1,dan@gmail.com,123,'USER'),
-    ('Den',21,2,den@gmail.com,123,'USER'),
-    ('Bob',19,3,bob@gmail.com,123,'');
+    ('Dan',20,1,'dan@gmail.com','123','USER'),
+    ('Den',21,2,'den@gmail.com','123','USER'),
+    ('Bob',19,3,'bob@gmail.com','123','USER');
 
 INSERT INTO t_employee_technologies(employee_id,technology_id)
 VALUES
