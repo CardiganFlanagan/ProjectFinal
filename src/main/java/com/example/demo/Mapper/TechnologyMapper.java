@@ -15,5 +15,5 @@ public interface TechnologyMapper {
     @Mapping(target = "code",source = "dtoCode")
     Technology toEntity(TechnologyDto technologyDto);
 
-    List<TechnologyDto> toDtos(List<Technology> technologyList);
+    List<TechnologyDto> toDtoList(List<Technology> technologyList);
 }

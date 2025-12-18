@@ -15,5 +15,5 @@ public interface TeamMapper {
     @Mapping(target = "name",source = "dtoName")
     Team toEntity(TeamDto teamDto);
 
-    List<TeamDto> toDto(List<Team> teamList);
+    List<TeamDto> toDtoList(List<Team> teamList);
 }
